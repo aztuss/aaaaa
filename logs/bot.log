@@ -1,0 +1,682 @@
+2026-03-29 00:04:15 [INFO    ] news_fetcher — Xəbər yükləyici: 240 yeni xəbər əlavə edildi, cəmi: 69
+2026-03-29 00:05:24 [INFO    ] news_fetcher — Xəbər yükləyici: 171 yeni xəbər əlavə edildi, cəmi: 69
+2026-03-29 00:07:23 [INFO    ] news_fetcher — 225 yeni xəbər, cəmi: 60
+2026-03-29 00:08:33 [INFO    ] news_fetcher — 166 yeni xəbər, cəmi: 61
+2026-03-29 00:09:42 [INFO    ] news_fetcher — 165 yeni xəbər, cəmi: 61
+2026-03-29 23:11:17 [INFO    ] news_fetcher — 234 yeni xəbər, cəmi: 54
+2026-03-29 23:11:18 [WARNING ] market_data — [EURUSD=X] Only 10 bars — not enough for indicators
+2026-03-29 23:11:18 [WARNING ] market_data — [BTC-USD] Only 10 bars — not enough for indicators
+2026-03-29 23:11:18 [WARNING ] market_data — [AAPL] Only 10 bars — not enough for indicators
+2026-03-29 23:11:18 [WARNING ] market_data — [NQ=F] Only 10 bars — not enough for indicators
+2026-03-29 23:11:18 [INFO    ] simplefx_client — Testing SimpleFX API connection...
+2026-03-29 23:11:19 [ERROR   ] simplefx_client — SimpleFX auth failed: 404 Client Error: Not Found for url: https://app.simplefx.com/connect/token
+2026-03-29 23:11:19 [ERROR   ] simplefx_client — SimpleFX connection test: FAILED (auth)
+2026-03-29 23:19:43 [INFO    ] news_fetcher — 233 yeni xəbər, cəmi: 54
+2026-03-29 23:19:44 [WARNING ] market_data — [EURUSD=X] Only 10 bars — not enough for indicators
+2026-03-29 23:19:44 [WARNING ] market_data — [BTC-USD] Only 10 bars — not enough for indicators
+2026-03-29 23:19:44 [WARNING ] market_data — [AAPL] Only 10 bars — not enough for indicators
+2026-03-29 23:19:44 [WARNING ] market_data — [NQ=F] Only 10 bars — not enough for indicators
+2026-03-29 23:19:44 [INFO    ] simplefx_client — Testing SimpleFX API connection...
+2026-03-29 23:19:45 [ERROR   ] simplefx_client — SimpleFX auth failed: 404 Client Error: Not Found for url: https://app.simplefx.com/connect/token
+2026-03-29 23:19:45 [ERROR   ] simplefx_client — SimpleFX connection test: FAILED (auth)
+2026-03-29 23:32:16 [INFO    ] news_fetcher — 233 yeni xəbər, cəmi: 54
+2026-03-29 23:33:35 [INFO    ] news_fetcher — 233 yeni xəbər, cəmi: 54
+2026-03-29 23:53:22 [INFO    ] news_fetcher — 233 yeni xəbər, cəmi: 59
+2026-03-30 21:37:25 [INFO    ] simplefx_client — SimpleFX API baglantisi test edilir...
+2026-03-30 21:37:25 [ERROR   ] simplefx_client — SimpleFX auth ugursuz: HTTP 404 — <?xml version="1.0" encoding="UTF-8"?>
+<Error><Code>NoSuchKey</Code><Message>The specified key does not exist.</Message><Key>error/too-many-requests.html</Key><RequestId>A7DJSM3HX2E530AF</RequestId><H
+2026-03-30 21:37:25 [ERROR   ] simplefx_client — SimpleFX: UGURSUZ (auth)
+2026-03-30 21:38:23 [INFO    ] simplefx_client — SimpleFX API baglantisi test edilir...
+2026-03-30 21:38:24 [ERROR   ] simplefx_client — SimpleFX auth ugursuz: HTTP 404 — <?xml version="1.0" encoding="UTF-8"?>
+<Error><Code>NoSuchKey</Code><Message>The specified key does not exist.</Message><Key>error/too-many-requests.html</Key><RequestId>S8VWJ7M72Q66ZA5F</RequestId><H
+2026-03-30 21:38:24 [ERROR   ] simplefx_client — SimpleFX: UGURSUZ (auth)
+2026-03-30 21:39:21 [INFO    ] simplefx_client — SimpleFX API baglantisi test edilir...
+2026-03-30 21:39:22 [ERROR   ] simplefx_client — SimpleFX auth ugursuz: HTTP 404 — <?xml version="1.0" encoding="UTF-8"?>
+<Error><Code>NoSuchKey</Code><Message>The specified key does not exist.</Message><Key>error/too-many-requests.html</Key><RequestId>GT6MDEYC6S3NDNKE</RequestId><H
+2026-03-30 21:39:22 [ERROR   ] simplefx_client — SimpleFX: UGURSUZ (auth)
+2026-03-30 21:41:01 [INFO    ] simplefx_client — SimpleFX API baglantisi test edilir...
+2026-03-30 21:41:01 [ERROR   ] simplefx_client — SimpleFX auth ugursuz: HTTP 404 — <?xml version="1.0" encoding="UTF-8"?>
+<Error><Code>NoSuchKey</Code><Message>The specified key does not exist.</Message><Key>error/too-many-requests.html</Key><RequestId>W9KD2MJ6QCE5NG2G</RequestId><H
+2026-03-30 21:41:01 [ERROR   ] simplefx_client — SimpleFX: UGURSUZ (auth)
+2026-03-30 21:42:18 [INFO    ] simplefx_client — SimpleFX API baglantisi test edilir...
+2026-03-30 21:42:19 [ERROR   ] simplefx_client — SimpleFX auth ugursuz: HTTP 404 — <?xml version="1.0" encoding="UTF-8"?>
+<Error><Code>NoSuchKey</Code><Message>The specified key does not exist.</Message><Key>error/too-many-requests.html</Key><RequestId>Y3W595V1AN76VC4Z</RequestId><H
+2026-03-30 21:42:19 [ERROR   ] simplefx_client — SimpleFX: UGURSUZ (auth)
+2026-03-30 21:46:10 [INFO    ] simplefx_client — SimpleFX API baglantisi test edilir...
+2026-03-30 21:46:11 [ERROR   ] simplefx_client — SimpleFX auth ugursuz: HTTP 404 — <?xml version="1.0" encoding="UTF-8"?>
+<Error><Code>NoSuchKey</Code><Message>The specified key does not exist.</Message><Key>error/too-many-requests.html</Key><RequestId>NQP8QR4K90XYC3BF</RequestId><H
+2026-03-30 21:46:11 [ERROR   ] simplefx_client — SimpleFX: UGURSUZ (auth)
+2026-03-30 21:53:16 [INFO    ] simplefx_client — SimpleFX API baglantisi test edilir...
+2026-03-30 21:53:16 [INFO    ] simplefx_client — SimpleFX: token alindi
+2026-03-30 21:53:17 [INFO    ] simplefx_client — SimpleFX: UGURLU — 3 hesab tapildi
+2026-03-30 21:53:17 [INFO    ] simplefx_client —   Hesab: ? | Balans: 1.0 | Tip: 
+2026-03-30 21:53:17 [INFO    ] simplefx_client —   Hesab: ? | Balans: 10000.0 | Tip: 
+2026-03-30 21:53:17 [INFO    ] simplefx_client —   Hesab: ? | Balans: 0.0 | Tip: 
+2026-03-30 22:23:53 [INFO    ] main — Bot Mode:       DEMO
+2026-03-30 22:23:53 [INFO    ] main — Symbols:        23
+2026-03-30 22:23:53 [INFO    ] main — Scan Interval:  60s
+2026-03-30 22:23:53 [INFO    ] main — Trade Size:     $10.0
+2026-03-30 22:23:53 [INFO    ] main — Max Trades/Day: 2 per symbol
+2026-03-30 22:23:53 [INFO    ] main — SL Multiplier:  1.5x ATR
+2026-03-30 22:23:53 [INFO    ] main — TP Multiplier:  3.0x ATR
+2026-03-30 22:23:53 [INFO    ] main — News Filter:    ON
+2026-03-30 22:23:53 [INFO    ] main — Log File:       logs/bot.log
+2026-03-30 22:23:53 [INFO    ] main — Trades CSV:     logs/trades.csv
+2026-03-30 22:23:53 [INFO    ] main — DEMO mode: SimpleFX credentials look set — verifying connection...
+2026-03-30 22:23:53 [INFO    ] simplefx_client — SimpleFX API baglantisi test edilir...
+2026-03-30 22:23:55 [INFO    ] simplefx_client — SimpleFX: token alindi
+2026-03-30 22:23:56 [INFO    ] simplefx_client — SimpleFX: UGURLU — 3 hesab tapildi
+2026-03-30 22:23:56 [INFO    ] simplefx_client —   Hesab: ? | Balans: 1.0 | Tip: 
+2026-03-30 22:23:56 [INFO    ] simplefx_client —   Hesab: ? | Balans: 10000.0 | Tip: 
+2026-03-30 22:23:56 [INFO    ] simplefx_client —   Hesab: ? | Balans: 0.0 | Tip: 
+2026-03-30 22:23:56 [INFO    ] main — SimpleFX connection: ✅ OK
+2026-03-30 22:23:56 [INFO    ] order_executor — OrderExecutor: DEMO rejimi — SimpleFX client yükləndi
+2026-03-30 22:23:56 [INFO    ] news_monitor — Xəbər monitoru başladı — hər 5 dəq yenilənir
+2026-03-30 22:24:14 [INFO    ] news_fetcher — 230 yeni xəbər, cəmi: 127
+2026-03-30 22:24:14 [INFO    ] news_monitor — [18:24:14] Xəbərlər yeniləndi — 88 xəbər (#1)
+2026-03-30 22:24:15 [INFO    ] news_fetcher — 56 yeni xəbər, cəmi: 127
+2026-03-30 22:24:15 [INFO    ] news_monitor — [18:24:15] Xəbərlər yeniləndi — 88 xəbər (#2)
+2026-03-30 22:24:15 [INFO    ] news_filter — NewsFilter: NewsMonitor ilə qoşuldu — AKTİV
+2026-03-30 22:24:15 [INFO    ] scanner — Davamlı skan döngüsü başladı — interval: 60s
+2026-03-30 22:24:15 [INFO    ] scanner — Dayandırmaq üçün Ctrl+C basın
+2026-03-30 22:24:15 [INFO    ] scanner — ────────────────────────────────────────────────────────────
+2026-03-30 22:24:15 [INFO    ] scanner — Skan #1 başladı — 2026-03-30 18:24:15 UTC
+2026-03-30 22:24:15 [INFO    ] scanner — Rejim: DEMO | Simvol: 23
+2026-03-30 22:24:15 [INFO    ] scanner — Bu günkü ticarətlər: {}
+2026-03-30 22:24:15 [INFO    ] scanner — ────────────────────────────────────────────────────────────
+2026-03-30 22:24:16 [INFO    ] scanner — [EURUSD] 📰 Xəbər bloku: Xəbər bloku: EURUSD: 'Federal Reserve Chair Jerome Powell Just Gave Investors Grea' (11 dəq əvvəl)
+2026-03-30 22:24:16 [INFO    ] scanner — [GBPUSD] 📰 Xəbər bloku: Xəbər bloku: GBPUSD: 'Federal Reserve Chair Jerome Powell Just Gave Investors Grea' (11 dəq əvvəl)
+2026-03-30 22:24:18 [INFO    ] scanner — [USDCHF] 📰 Xəbər bloku: Xəbər bloku: USDCHF: 'Trump interested in calling on Arab states to help pay for I' (17 dəq əvvəl)
+2026-03-30 22:24:18 [INFO    ] order_executor — [AUDUSD] ✅ Siqnal: SELL | Giriş=0.68551 | SL=0.68620 | TP=0.68413 | ATR=0.00046 | Lot=0.145
+2026-03-30 22:24:18 [INFO    ] order_executor — [AUDUSD] Səbəblər: Forex active — new_york session | 1H trend: SELL (EMA50<200) | Price 0.68551 below 15M EMA50 0.68564 | RSI=50.3 OK for SELL
+2026-03-30 22:24:18 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL AUDUSD lot=0.145 SL=0.68620 TP=0.68413
+2026-03-30 22:24:18 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-29d0ef97-492e-42fe-ba5e-7eb39dc1de64"
+}
+2026-03-30 22:24:18 [ERROR   ] order_executor — [AUDUSD] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:24:19 [INFO    ] scanner — [USDCAD] 📰 Xəbər bloku: Xəbər bloku: USDCAD: 'Trump interested in calling on Arab states to help pay for I' (17 dəq əvvəl)
+2026-03-30 22:24:20 [INFO    ] order_executor — [GBPJPY] ✅ Siqnal: SELL | Giriş=210.42599 | SL=210.64010 | TP=209.99778 | ATR=0.14274 | Lot=0.001
+2026-03-30 22:24:20 [INFO    ] order_executor — [GBPJPY] Səbəblər: Forex active — new_york session | 1H trend: SELL (EMA50<200) | Price 210.42599 below 15M EMA50 210.87952 | RSI=42.8 OK for SELL
+2026-03-30 22:24:20 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL GBPJPY lot=0.001 SL=210.64010 TP=209.99778
+2026-03-30 22:24:20 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-b198c6b3-b74f-451e-ba8e-6a65e9f6d213"
+}
+2026-03-30 22:24:20 [ERROR   ] order_executor — [GBPJPY] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:24:21 [INFO    ] order_executor — [NZDUSD] ✅ Siqnal: SELL | Giriş=0.57198 | SL=0.57252 | TP=0.57092 | ATR=0.00036 | Lot=0.187
+2026-03-30 22:24:21 [INFO    ] order_executor — [NZDUSD] Səbəblər: Forex active — new_york session | 1H trend: SELL (EMA50<200) | Price 0.57198 below 15M EMA50 0.57224 | RSI=51.6 OK for SELL
+2026-03-30 22:24:21 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL NZDUSD lot=0.187 SL=0.57252 TP=0.57092
+2026-03-30 22:24:21 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-46a86190-382e-4486-b916-7285230b4f36"
+}
+2026-03-30 22:24:21 [ERROR   ] order_executor — [NZDUSD] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:24:22 [INFO    ] order_executor — [EURGBP] ✅ Siqnal: BUY | Giriş=0.86887 | SL=0.86824 | TP=0.87014 | ATR=0.00042 | Lot=0.158
+2026-03-30 22:24:22 [INFO    ] order_executor — [EURGBP] Səbəblər: Forex active — new_york session | 1H trend: BUY (EMA50>200 | Price 0.86887 above 15M EMA50 0.86841 | RSI=55.0 OK for BUY
+2026-03-30 22:24:22 [INFO    ] simplefx_client — SimpleFX: sifaris → BUY EURGBP lot=0.158 SL=0.86824 TP=0.87014
+2026-03-30 22:24:23 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-c0a6b09e-c190-45ab-bce6-04835cd91c82"
+}
+2026-03-30 22:24:23 [ERROR   ] order_executor — [EURGBP] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:24:23 [INFO    ] scanner — [US100] 📰 Xəbər bloku: Xəbər bloku: US100: 'Trump interested in calling on Arab states to help pay for I' (17 dəq əvvəl)
+2026-03-30 22:24:24 [INFO    ] scanner — [US500] 📰 Xəbər bloku: Xəbər bloku: US500: 'Federal Reserve Chair Jerome Powell Just Gave Investors Grea' (11 dəq əvvəl)
+2026-03-30 22:24:24 [INFO    ] scanner — [BTCUSD] 📰 Xəbər bloku: Xəbər bloku: BTCUSD: 'Trump interested in calling on Arab states to help pay for I' (17 dəq əvvəl)
+2026-03-30 22:24:25 [INFO    ] order_executor — [ETHUSD] ✅ Siqnal: SELL | Giriş=2041.98828 | SL=2054.36082 | TP=2017.24320 | ATR=8.24836 | Lot=0.001
+2026-03-30 22:24:25 [INFO    ] order_executor — [ETHUSD] Səbəblər: Crypto 24/7 | 1H trend: SELL (EMA50<200) | Price 2041.98828 below 15M EMA50 2052.26074 | RSI=40.0 OK for SELL | Price 2041.9883 <= VWAP 2046.8304
+2026-03-30 22:24:25 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL ETHUSD lot=0.001 SL=2054.36082 TP=2017.24320
+2026-03-30 22:24:25 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-a6bd98ec-413d-42f2-8b7c-b715299d5260"
+}
+2026-03-30 22:24:25 [ERROR   ] order_executor — [ETHUSD] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:24:26 [INFO    ] order_executor — [SOLUSD] ✅ Siqnal: SELL | Giriş=83.02489 | SL=83.40761 | TP=82.25946 | ATR=0.25514 | Lot=0.001
+2026-03-30 22:24:26 [INFO    ] order_executor — [SOLUSD] Səbəblər: Crypto 24/7 | 1H trend: SELL (EMA50<200) | Price 83.02489 below 15M EMA50 83.73919 | RSI=34.1 OK for SELL | Price 83.0249 <= VWAP 83.5971
+2026-03-30 22:24:26 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL SOLUSD lot=0.001 SL=83.40761 TP=82.25946
+2026-03-30 22:24:26 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-c6c3a7d2-0b32-4155-b45d-9d1a60ef81b8"
+}
+2026-03-30 22:24:26 [ERROR   ] order_executor — [SOLUSD] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:24:27 [INFO    ] order_executor — [AAPL.US] ✅ Siqnal: SELL | Giriş=246.42999 | SL=247.76893 | TP=243.75212 | ATR=0.89262 | Lot=0.001
+2026-03-30 22:24:27 [INFO    ] order_executor — [AAPL.US] Səbəblər: US stock — NYSE session | 1H trend: SELL (EMA50<200) | Price 246.42999 below 15M EMA50 249.12582 | RSI=37.7 OK for SELL | Price 246.4300 <= VWAP 247.1848
+2026-03-30 22:24:27 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL AAPL.US lot=0.001 SL=247.76893 TP=243.75212
+2026-03-30 22:24:27 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-6ac4cfb7-369d-44dc-a05b-7990696b1b03"
+}
+2026-03-30 22:24:27 [ERROR   ] order_executor — [AAPL.US] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:24:28 [INFO    ] order_executor — [MSFT.US] ✅ Siqnal: SELL | Giriş=359.40140 | SL=361.64707 | TP=354.91006 | ATR=1.49711 | Lot=0.001
+2026-03-30 22:24:28 [INFO    ] order_executor — [MSFT.US] Səbəblər: US stock — NYSE session | 1H trend: SELL (EMA50<200) | Price 359.40140 below 15M EMA50 361.79616 | RSI=43.7 OK for SELL | Price 359.4014 <= VWAP 361.6212
+2026-03-30 22:24:28 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL MSFT.US lot=0.001 SL=361.64707 TP=354.91006
+2026-03-30 22:24:28 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-05328b5a-7d5f-4a32-b699-caef7aeb4172"
+}
+2026-03-30 22:24:28 [ERROR   ] order_executor — [MSFT.US] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:24:29 [INFO    ] order_executor — [NVDA.US] ✅ Siqnal: SELL | Giriş=166.03500 | SL=167.15848 | TP=163.78806 | ATR=0.74898 | Lot=0.001
+2026-03-30 22:24:29 [INFO    ] order_executor — [NVDA.US] Səbəblər: US stock — NYSE session | 1H trend: SELL (EMA50<200) | Price 166.03500 below 15M EMA50 168.43133 | RSI=38.9 OK for SELL | Price 166.0350 <= VWAP 167.0935
+2026-03-30 22:24:29 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL NVDA.US lot=0.001 SL=167.15848 TP=163.78806
+2026-03-30 22:24:29 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-fc6268ea-1af3-4a73-b65a-63fae637f9a0"
+}
+2026-03-30 22:24:29 [ERROR   ] order_executor — [NVDA.US] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:24:30 [INFO    ] order_executor — [AMZN.US] ✅ Siqnal: SELL | Giriş=201.45000 | SL=202.55676 | TP=199.23647 | ATR=0.73784 | Lot=0.001
+2026-03-30 22:24:30 [INFO    ] order_executor — [AMZN.US] Səbəblər: US stock — NYSE session | 1H trend: SELL (EMA50<200) | Price 201.45000 below 15M EMA50 202.93946 | RSI=43.4 OK for SELL | Price 201.4500 <= VWAP 202.0214
+2026-03-30 22:24:30 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL AMZN.US lot=0.001 SL=202.55676 TP=199.23647
+2026-03-30 22:24:31 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-926cc257-9520-413c-a0de-ebc6de572284"
+}
+2026-03-30 22:24:31 [ERROR   ] order_executor — [AMZN.US] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:24:31 [INFO    ] scanner — Skan #1 tamamlandı — Skanlanan: 23 | Siqnal: 10 | İcra: 0 | Blok: 13
+2026-03-30 22:24:31 [INFO    ] scanner — ⏳ Növbəti skan 60 saniyədə...
+2026-03-30 22:25:31 [INFO    ] scanner — ────────────────────────────────────────────────────────────
+2026-03-30 22:25:31 [INFO    ] scanner — Skan #2 başladı — 2026-03-30 18:25:31 UTC
+2026-03-30 22:25:31 [INFO    ] scanner — Rejim: DEMO | Simvol: 23
+2026-03-30 22:25:31 [INFO    ] scanner — Bu günkü ticarətlər: {}
+2026-03-30 22:25:31 [INFO    ] scanner — ────────────────────────────────────────────────────────────
+2026-03-30 22:25:31 [INFO    ] scanner — [EURUSD] 📰 Xəbər bloku: Xəbər bloku: EURUSD: 'Federal Reserve Chair Jerome Powell Just Gave Investors Grea' (12 dəq əvvəl)
+2026-03-30 22:25:32 [INFO    ] scanner — [GBPUSD] 📰 Xəbər bloku: Xəbər bloku: GBPUSD: 'Federal Reserve Chair Jerome Powell Just Gave Investors Grea' (13 dəq əvvəl)
+2026-03-30 22:25:32 [INFO    ] scanner — [USDCHF] 📰 Xəbər bloku: Xəbər bloku: USDCHF: 'Trump interested in calling on Arab states to help pay for I' (19 dəq əvvəl)
+2026-03-30 22:25:33 [INFO    ] order_executor — [AUDUSD] ✅ Siqnal: SELL | Giriş=0.68551 | SL=0.68620 | TP=0.68413 | ATR=0.00046 | Lot=0.145
+2026-03-30 22:25:33 [INFO    ] order_executor — [AUDUSD] Səbəblər: Forex active — new_york session | 1H trend: SELL (EMA50<200) | Price 0.68551 below 15M EMA50 0.68564 | RSI=50.3 OK for SELL
+2026-03-30 22:25:33 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL AUDUSD lot=0.145 SL=0.68620 TP=0.68413
+2026-03-30 22:25:33 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-90ff2aee-501b-4066-b1b3-bce63975ca16"
+}
+2026-03-30 22:25:33 [ERROR   ] order_executor — [AUDUSD] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:25:34 [INFO    ] scanner — [USDCAD] 📰 Xəbər bloku: Xəbər bloku: USDCAD: 'Trump interested in calling on Arab states to help pay for I' (19 dəq əvvəl)
+2026-03-30 22:25:34 [INFO    ] order_executor — [GBPJPY] ✅ Siqnal: SELL | Giriş=210.41400 | SL=210.62940 | TP=209.98321 | ATR=0.14360 | Lot=0.001
+2026-03-30 22:25:34 [INFO    ] order_executor — [GBPJPY] Səbəblər: Forex active — new_york session | 1H trend: SELL (EMA50<200) | Price 210.41400 below 15M EMA50 210.87905 | RSI=42.1 OK for SELL
+2026-03-30 22:25:34 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL GBPJPY lot=0.001 SL=210.62940 TP=209.98321
+2026-03-30 22:25:35 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-18ee018e-6987-45a6-8879-89c9a203464f"
+}
+2026-03-30 22:25:35 [ERROR   ] order_executor — [GBPJPY] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:25:35 [INFO    ] order_executor — [NZDUSD] ✅ Siqnal: SELL | Giriş=0.57198 | SL=0.57252 | TP=0.57092 | ATR=0.00036 | Lot=0.187
+2026-03-30 22:25:35 [INFO    ] order_executor — [NZDUSD] Səbəblər: Forex active — new_york session | 1H trend: SELL (EMA50<200) | Price 0.57198 below 15M EMA50 0.57224 | RSI=51.6 OK for SELL
+2026-03-30 22:25:35 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL NZDUSD lot=0.187 SL=0.57252 TP=0.57092
+2026-03-30 22:25:36 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-83d6ada6-ce5d-4937-9de6-d5837ae1c075"
+}
+2026-03-30 22:25:36 [ERROR   ] order_executor — [NZDUSD] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:25:36 [INFO    ] order_executor — [EURGBP] ✅ Siqnal: BUY | Giriş=0.86889 | SL=0.86826 | TP=0.87016 | ATR=0.00042 | Lot=0.158
+2026-03-30 22:25:36 [INFO    ] order_executor — [EURGBP] Səbəblər: Forex active — new_york session | 1H trend: BUY (EMA50>200 | Price 0.86889 above 15M EMA50 0.86841 | RSI=55.4 OK for BUY
+2026-03-30 22:25:36 [INFO    ] simplefx_client — SimpleFX: sifaris → BUY EURGBP lot=0.158 SL=0.86826 TP=0.87016
+2026-03-30 22:25:37 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-00518af4-2112-4841-a398-e51184081b3a"
+}
+2026-03-30 22:25:37 [ERROR   ] order_executor — [EURGBP] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:25:37 [INFO    ] scanner — [US100] 📰 Xəbər bloku: Xəbər bloku: US100: 'Trump interested in calling on Arab states to help pay for I' (19 dəq əvvəl)
+2026-03-30 22:25:38 [INFO    ] scanner — [US500] 📰 Xəbər bloku: Xəbər bloku: US500: 'Federal Reserve Chair Jerome Powell Just Gave Investors Grea' (13 dəq əvvəl)
+2026-03-30 22:25:38 [INFO    ] scanner — [BTCUSD] 📰 Xəbər bloku: Xəbər bloku: BTCUSD: 'Trump interested in calling on Arab states to help pay for I' (19 dəq əvvəl)
+2026-03-30 22:25:38 [INFO    ] order_executor — [ETHUSD] ✅ Siqnal: SELL | Giriş=2038.96387 | SL=2051.33641 | TP=2014.21878 | ATR=8.24836 | Lot=0.001
+2026-03-30 22:25:38 [INFO    ] order_executor — [ETHUSD] Səbəblər: Crypto 24/7 | 1H trend: SELL (EMA50<200) | Price 2038.96387 below 15M EMA50 2052.14214 | RSI=37.5 OK for SELL | Price 2038.9639 <= VWAP 2046.8166
+2026-03-30 22:25:38 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL ETHUSD lot=0.001 SL=2051.33641 TP=2014.21878
+2026-03-30 22:25:39 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-fbf8976b-f826-45c4-bfde-bb4311057226"
+}
+2026-03-30 22:25:39 [ERROR   ] order_executor — [ETHUSD] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:25:39 [INFO    ] order_executor — [SOLUSD] ✅ Siqnal: SELL | Giriş=83.03642 | SL=83.41914 | TP=82.27099 | ATR=0.25514 | Lot=0.001
+2026-03-30 22:25:39 [INFO    ] order_executor — [SOLUSD] Səbəblər: Crypto 24/7 | 1H trend: SELL (EMA50<200) | Price 83.03642 below 15M EMA50 83.73964 | RSI=34.3 OK for SELL | Price 83.0364 <= VWAP 83.5971
+2026-03-30 22:25:39 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL SOLUSD lot=0.001 SL=83.41914 TP=82.27099
+2026-03-30 22:25:40 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-a7c59579-4c34-4d90-b6bb-1a2d2c6a2927"
+}
+2026-03-30 22:25:40 [ERROR   ] order_executor — [SOLUSD] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:25:40 [INFO    ] order_executor — [AAPL.US] ✅ Siqnal: SELL | Giriş=246.56000 | SL=247.90215 | TP=243.87570 | ATR=0.89477 | Lot=0.001
+2026-03-30 22:25:40 [INFO    ] order_executor — [AAPL.US] Səbəblər: US stock — NYSE session | 1H trend: SELL (EMA50<200) | Price 246.56000 below 15M EMA50 249.13092 | RSI=38.6 OK for SELL | Price 246.5600 <= VWAP 247.1844
+2026-03-30 22:25:40 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL AAPL.US lot=0.001 SL=247.90215 TP=243.87570
+2026-03-30 22:25:41 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-99a09d70-f181-4b0b-8de0-703e9604aa33"
+}
+2026-03-30 22:25:41 [ERROR   ] order_executor — [AAPL.US] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:25:41 [INFO    ] order_executor — [MSFT.US] ✅ Siqnal: SELL | Giriş=359.04999 | SL=361.29566 | TP=354.55865 | ATR=1.49711 | Lot=0.001
+2026-03-30 22:25:41 [INFO    ] order_executor — [MSFT.US] Səbəblər: US stock — NYSE session | 1H trend: SELL (EMA50<200) | Price 359.04999 below 15M EMA50 361.78238 | RSI=41.9 OK for SELL | Price 359.0500 <= VWAP 361.5987
+2026-03-30 22:25:41 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL MSFT.US lot=0.001 SL=361.29566 TP=354.55865
+2026-03-30 22:25:42 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-f4d91ccf-814f-426b-a5b2-d8aee5a6fbb0"
+}
+2026-03-30 22:25:42 [ERROR   ] order_executor — [MSFT.US] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:25:43 [INFO    ] order_executor — [NVDA.US] ✅ Siqnal: SELL | Giriş=165.92000 | SL=167.04347 | TP=163.67305 | ATR=0.74898 | Lot=0.001
+2026-03-30 22:25:43 [INFO    ] order_executor — [NVDA.US] Səbəblər: US stock — NYSE session | 1H trend: SELL (EMA50<200) | Price 165.92000 below 15M EMA50 168.42682 | RSI=38.0 OK for SELL | Price 165.9200 <= VWAP 167.0914
+2026-03-30 22:25:43 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL NVDA.US lot=0.001 SL=167.04347 TP=163.67305
+2026-03-30 22:25:43 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-27acc4c2-80e0-45b2-8f87-77dfedaecb8e"
+}
+2026-03-30 22:25:43 [ERROR   ] order_executor — [NVDA.US] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:25:44 [INFO    ] order_executor — [AMZN.US] ✅ Siqnal: SELL | Giriş=201.28999 | SL=202.40319 | TP=199.06361 | ATR=0.74213 | Lot=0.001
+2026-03-30 22:25:44 [INFO    ] order_executor — [AMZN.US] Səbəblər: US stock — NYSE session | 1H trend: SELL (EMA50<200) | Price 201.28999 below 15M EMA50 202.93318 | RSI=42.1 OK for SELL | Price 201.2900 <= VWAP 202.0190
+2026-03-30 22:25:44 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL AMZN.US lot=0.001 SL=202.40319 TP=199.06361
+2026-03-30 22:25:44 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-0fa6c6b0-6df2-4894-abf1-16d3842d4315"
+}
+2026-03-30 22:25:44 [ERROR   ] order_executor — [AMZN.US] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:25:45 [INFO    ] scanner — Skan #2 tamamlandı — Skanlanan: 23 | Siqnal: 10 | İcra: 0 | Blok: 13
+2026-03-30 22:25:45 [INFO    ] scanner — ⏳ Növbəti skan 60 saniyədə...
+2026-03-30 22:26:45 [INFO    ] scanner — ────────────────────────────────────────────────────────────
+2026-03-30 22:26:45 [INFO    ] scanner — Skan #3 başladı — 2026-03-30 18:26:45 UTC
+2026-03-30 22:26:45 [INFO    ] scanner — Rejim: DEMO | Simvol: 23
+2026-03-30 22:26:45 [INFO    ] scanner — Bu günkü ticarətlər: {}
+2026-03-30 22:26:45 [INFO    ] scanner — ────────────────────────────────────────────────────────────
+2026-03-30 22:26:45 [INFO    ] scanner — [EURUSD] 📰 Xəbər bloku: Xəbər bloku: EURUSD: 'Federal Reserve Chair Jerome Powell Just Gave Investors Grea' (14 dəq əvvəl)
+2026-03-30 22:26:45 [INFO    ] scanner — [GBPUSD] 📰 Xəbər bloku: Xəbər bloku: GBPUSD: 'Federal Reserve Chair Jerome Powell Just Gave Investors Grea' (14 dəq əvvəl)
+2026-03-30 22:26:46 [INFO    ] scanner — [USDCHF] 📰 Xəbər bloku: Xəbər bloku: USDCHF: 'Trump interested in calling on Arab states to help pay for I' (20 dəq əvvəl)
+2026-03-30 22:26:46 [INFO    ] order_executor — [AUDUSD] ✅ Siqnal: SELL | Giriş=0.68546 | SL=0.68615 | TP=0.68406 | ATR=0.00046 | Lot=0.143
+2026-03-30 22:26:46 [INFO    ] order_executor — [AUDUSD] Səbəblər: Forex active — new_york session | 1H trend: SELL (EMA50<200) | Price 0.68546 below 15M EMA50 0.68564 | RSI=49.5 OK for SELL
+2026-03-30 22:26:46 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL AUDUSD lot=0.143 SL=0.68615 TP=0.68406
+2026-03-30 22:26:46 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-6192281b-7c93-4924-b203-3e1dd34cc362"
+}
+2026-03-30 22:26:46 [ERROR   ] order_executor — [AUDUSD] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:26:47 [INFO    ] scanner — [USDCAD] 📰 Xəbər bloku: Xəbər bloku: USDCAD: 'Trump interested in calling on Arab states to help pay for I' (20 dəq əvvəl)
+2026-03-30 22:26:48 [INFO    ] order_executor — [GBPJPY] ✅ Siqnal: SELL | Giriş=210.40100 | SL=210.61640 | TP=209.97021 | ATR=0.14360 | Lot=0.001
+2026-03-30 22:26:48 [INFO    ] order_executor — [GBPJPY] Səbəblər: Forex active — new_york session | 1H trend: SELL (EMA50<200) | Price 210.40100 below 15M EMA50 210.87854 | RSI=41.4 OK for SELL
+2026-03-30 22:26:48 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL GBPJPY lot=0.001 SL=210.61640 TP=209.97021
+2026-03-30 22:26:48 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-9ca1c281-5aa5-43cf-9236-6df958536a2f"
+}
+2026-03-30 22:26:48 [ERROR   ] order_executor — [GBPJPY] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:26:49 [INFO    ] order_executor — [NZDUSD] ✅ Siqnal: SELL | Giriş=0.57198 | SL=0.57252 | TP=0.57092 | ATR=0.00036 | Lot=0.187
+2026-03-30 22:26:49 [INFO    ] order_executor — [NZDUSD] Səbəblər: Forex active — new_york session | 1H trend: SELL (EMA50<200) | Price 0.57198 below 15M EMA50 0.57224 | RSI=51.6 OK for SELL
+2026-03-30 22:26:49 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL NZDUSD lot=0.187 SL=0.57252 TP=0.57092
+2026-03-30 22:26:49 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-463d16dd-94b3-4f95-af9b-f4f37e008f96"
+}
+2026-03-30 22:26:49 [ERROR   ] order_executor — [NZDUSD] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:26:50 [INFO    ] order_executor — [EURGBP] ✅ Siqnal: BUY | Giriş=0.86895 | SL=0.86832 | TP=0.87022 | ATR=0.00042 | Lot=0.158
+2026-03-30 22:26:50 [INFO    ] order_executor — [EURGBP] Səbəblər: Forex active — new_york session | 1H trend: BUY (EMA50>200 | Price 0.86895 above 15M EMA50 0.86841 | RSI=56.6 OK for BUY
+2026-03-30 22:26:50 [INFO    ] simplefx_client — SimpleFX: sifaris → BUY EURGBP lot=0.158 SL=0.86832 TP=0.87022
+2026-03-30 22:26:50 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-a0125a01-bd8f-4fcd-8736-e3543252f06d"
+}
+2026-03-30 22:26:50 [ERROR   ] order_executor — [EURGBP] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:26:51 [INFO    ] scanner — [US100] 📰 Xəbər bloku: Xəbər bloku: US100: 'Trump interested in calling on Arab states to help pay for I' (20 dəq əvvəl)
+2026-03-30 22:26:52 [INFO    ] scanner — [US500] 📰 Xəbər bloku: Xəbər bloku: US500: 'Federal Reserve Chair Jerome Powell Just Gave Investors Grea' (14 dəq əvvəl)
+2026-03-30 22:26:52 [INFO    ] scanner — [BTCUSD] 📰 Xəbər bloku: Xəbər bloku: BTCUSD: 'Trump interested in calling on Arab states to help pay for I' (20 dəq əvvəl)
+2026-03-30 22:26:52 [INFO    ] order_executor — [ETHUSD] ✅ Siqnal: SELL | Giriş=2032.94092 | SL=2045.67292 | TP=2007.47691 | ATR=8.48800 | Lot=0.001
+2026-03-30 22:26:52 [INFO    ] order_executor — [ETHUSD] Səbəblər: Crypto 24/7 | 1H trend: SELL (EMA50<200) | Price 2032.94092 below 15M EMA50 2051.90594 | RSI=33.6 OK for SELL | Price 2032.9409 <= VWAP 2046.7833
+2026-03-30 22:26:52 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL ETHUSD lot=0.001 SL=2045.67292 TP=2007.47691
+2026-03-30 22:26:52 [INFO    ] news_fetcher — 131 yeni xəbər, cəmi: 135
+2026-03-30 22:26:52 [INFO    ] news_monitor — [18:26:52] Xəbərlər yeniləndi — 95 xəbər (#3)
+2026-03-30 22:26:53 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-d0984aab-7fef-4474-8a18-387cc4240fd0"
+}
+2026-03-30 22:26:53 [ERROR   ] order_executor — [ETHUSD] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:26:53 [INFO    ] scanner — [SOLUSD] 📰 Xəbər bloku: Xəbər bloku: SOLUSD: 'Bitcoin, XRP, Ethereum, and Solana Are All Down Over 40% Fro' (25 dəq əvvəl)
+2026-03-30 22:26:54 [INFO    ] order_executor — [AAPL.US] ✅ Siqnal: SELL | Giriş=246.53000 | SL=247.87215 | TP=243.84570 | ATR=0.89477 | Lot=0.001
+2026-03-30 22:26:54 [INFO    ] order_executor — [AAPL.US] Səbəblər: US stock — NYSE session | 1H trend: SELL (EMA50<200) | Price 246.53000 below 15M EMA50 249.12974 | RSI=38.4 OK for SELL | Price 246.5300 <= VWAP 247.1830
+2026-03-30 22:26:54 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL AAPL.US lot=0.001 SL=247.87215 TP=243.84570
+2026-03-30 22:26:54 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-cdf495fc-a0d4-4099-ab10-ebc2cdcf9092"
+}
+2026-03-30 22:26:54 [ERROR   ] order_executor — [AAPL.US] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:26:55 [INFO    ] order_executor — [MSFT.US] ✅ Siqnal: SELL | Giriş=358.76999 | SL=361.01566 | TP=354.27865 | ATR=1.49711 | Lot=0.001
+2026-03-30 22:26:55 [INFO    ] order_executor — [MSFT.US] Səbəblər: US stock — NYSE session | 1H trend: SELL (EMA50<200) | Price 358.76999 below 15M EMA50 361.77140 | RSI=40.5 OK for SELL | Price 358.7700 <= VWAP 361.5911
+2026-03-30 22:26:55 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL MSFT.US lot=0.001 SL=361.01566 TP=354.27865
+2026-03-30 22:26:55 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-e3f4721d-d802-49c1-bda4-93a25c64f8e3"
+}
+2026-03-30 22:26:55 [ERROR   ] order_executor — [MSFT.US] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:26:56 [INFO    ] order_executor — [NVDA.US] ✅ Siqnal: SELL | Giriş=165.86501 | SL=166.98955 | TP=163.61592 | ATR=0.74970 | Lot=0.001
+2026-03-30 22:26:56 [INFO    ] order_executor — [NVDA.US] Səbəblər: US stock — NYSE session | 1H trend: SELL (EMA50<200) | Price 165.86501 below 15M EMA50 168.42466 | RSI=37.7 OK for SELL | Price 165.8650 <= VWAP 167.0888
+2026-03-30 22:26:56 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL NVDA.US lot=0.001 SL=166.98955 TP=163.61592
+2026-03-30 22:26:56 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-c0d6f1fe-58fd-4953-9e29-e7c4aa8dd850"
+}
+2026-03-30 22:26:56 [ERROR   ] order_executor — [NVDA.US] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:26:57 [INFO    ] order_executor — [AMZN.US] ✅ Siqnal: SELL | Giriş=201.08501 | SL=202.22016 | TP=198.81469 | ATR=0.75677 | Lot=0.001
+2026-03-30 22:26:57 [INFO    ] order_executor — [AMZN.US] Səbəblər: US stock — NYSE session | 1H trend: SELL (EMA50<200) | Price 201.08501 below 15M EMA50 202.92515 | RSI=40.6 OK for SELL | Price 201.0850 <= VWAP 202.0145
+2026-03-30 22:26:57 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL AMZN.US lot=0.001 SL=202.22016 TP=198.81469
+2026-03-30 22:26:57 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-153c0088-4a3e-45cf-998f-fc3839193f78"
+}
+2026-03-30 22:26:57 [ERROR   ] order_executor — [AMZN.US] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:26:57 [INFO    ] scanner — Skan #3 tamamlandı — Skanlanan: 23 | Siqnal: 9 | İcra: 0 | Blok: 14
+2026-03-30 22:26:57 [INFO    ] scanner — ⏳ Növbəti skan 60 saniyədə...
+2026-03-30 22:27:17 [INFO    ] scanner — Bot istifadəçi tərəfindən dayandırıldı (Ctrl+C)
+2026-03-30 22:45:11 [INFO    ] main — Bot Mode:       DEMO
+2026-03-30 22:45:11 [INFO    ] main — Symbols:        23
+2026-03-30 22:45:11 [INFO    ] main — Scan Interval:  60s
+2026-03-30 22:45:11 [INFO    ] main — Trade Size:     $10.0
+2026-03-30 22:45:11 [INFO    ] main — Max Trades/Day: 2 per symbol
+2026-03-30 22:45:11 [INFO    ] main — SL Multiplier:  1.5x ATR
+2026-03-30 22:45:11 [INFO    ] main — TP Multiplier:  3.0x ATR
+2026-03-30 22:45:11 [INFO    ] main — News Filter:    ON
+2026-03-30 22:45:11 [INFO    ] main — Log File:       logs/bot.log
+2026-03-30 22:45:11 [INFO    ] main — Trades CSV:     logs/trades.csv
+2026-03-30 22:45:11 [INFO    ] main — DEMO mode: SimpleFX credentials look set — verifying connection...
+2026-03-30 22:45:11 [INFO    ] simplefx_client — SimpleFX API baglantisi test edilir...
+2026-03-30 22:45:12 [INFO    ] simplefx_client — SimpleFX: token alindi
+2026-03-30 22:45:12 [INFO    ] simplefx_client — SimpleFX: UGURLU — 3 hesab tapildi
+2026-03-30 22:45:12 [INFO    ] simplefx_client —   Hesab: ? | Balans: 1.0 | Tip: 
+2026-03-30 22:45:12 [INFO    ] simplefx_client —   Hesab: ? | Balans: 10000.0 | Tip: 
+2026-03-30 22:45:12 [INFO    ] simplefx_client —   Hesab: ? | Balans: 0.0 | Tip: 
+2026-03-30 22:45:12 [INFO    ] main — SimpleFX connection: ✅ OK
+2026-03-30 22:45:12 [INFO    ] risk_manager — Loaded today's trade counts from CSV: {}
+2026-03-30 22:45:12 [INFO    ] order_executor — OrderExecutor: DEMO rejimi — SimpleFX client yükləndi
+2026-03-30 22:45:12 [INFO    ] news_monitor — Xəbər monitoru başladı — hər 5 dəq yenilənir
+2026-03-30 22:45:20 [INFO    ] news_fetcher — 252 yeni xəbər, cəmi: 127
+2026-03-30 22:45:20 [INFO    ] news_fetcher — 8 yeni xəbər, cəmi: 127
+2026-03-30 22:45:20 [INFO    ] news_monitor — [18:45:20] Xəbərlər yeniləndi — 88 xəbər (#1)
+2026-03-30 22:45:20 [INFO    ] news_monitor — [18:45:20] Xəbərlər yeniləndi — 88 xəbər (#2)
+2026-03-30 22:45:20 [INFO    ] news_filter — NewsFilter: NewsMonitor ilə qoşuldu — AKTİV
+2026-03-30 22:45:20 [INFO    ] scanner — Davamlı skan döngüsü başladı — interval: 60s
+2026-03-30 22:45:20 [INFO    ] scanner — Dayandırmaq üçün Ctrl+C basın
+2026-03-30 22:45:20 [INFO    ] scanner — ────────────────────────────────────────────────────────────
+2026-03-30 22:45:20 [INFO    ] scanner — Skan #1 başladı — 2026-03-30 18:45:20 UTC
+2026-03-30 22:45:20 [INFO    ] scanner — Rejim: DEMO | Simvol: 23
+2026-03-30 22:45:20 [INFO    ] scanner — Bu günkü ticarətlər: {}
+2026-03-30 22:45:20 [INFO    ] scanner — ────────────────────────────────────────────────────────────
+2026-03-30 22:45:21 [INFO    ] scanner — [EURUSD] 📰 Xəbər bloku: Xəbər bloku: EURUSD: 'Microsoft Stock Rises After Unveiling Game-Changing Multi-Mo' (1 dəq əvvəl)
+2026-03-30 22:45:21 [INFO    ] order_executor — [GBPUSD] ✅ Siqnal: SELL | Giriş=1.31908 | SL=1.32023 | TP=1.31679 | ATR=0.00076 | Lot=0.087
+2026-03-30 22:45:21 [INFO    ] order_executor — [GBPUSD] Səbəblər: Forex active — new_york session | 1H trend: SELL (EMA50<200) | Price 1.31908 below 15M EMA50 1.32124 | RSI=43.5 OK for SELL
+2026-03-30 22:45:22 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL GBPUSD lot=0.087 SL=1.32023 TP=1.31679 (Hesab: None)
+2026-03-30 22:45:22 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-52af8a93-5e3c-4574-97dc-10c7fb597e9a"
+}
+2026-03-30 22:45:22 [ERROR   ] order_executor — [GBPUSD] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:45:23 [INFO    ] scanner — [USDCHF] 📰 Xəbər bloku: Xəbər bloku: USDCHF: 'Microsoft Stock Rises After Unveiling Game-Changing Multi-Mo' (1 dəq əvvəl)
+2026-03-30 22:45:23 [INFO    ] order_executor — [AUDUSD] ✅ Siqnal: SELL | Giriş=0.68534 | SL=0.68604 | TP=0.68396 | ATR=0.00046 | Lot=0.144
+2026-03-30 22:45:23 [INFO    ] order_executor — [AUDUSD] Səbəblər: Forex active — new_york session | 1H trend: SELL (EMA50<200) | Price 0.68534 below 15M EMA50 0.68560 | RSI=48.3 OK for SELL
+2026-03-30 22:45:23 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL AUDUSD lot=0.144 SL=0.68604 TP=0.68396 (Hesab: None)
+2026-03-30 22:45:23 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-0add1170-f894-4521-8dba-a3aa8bf8ee3e"
+}
+2026-03-30 22:45:23 [ERROR   ] order_executor — [AUDUSD] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:45:24 [INFO    ] order_executor — [USDCAD] ✅ Siqnal: BUY | Giriş=1.39245 | SL=1.39097 | TP=1.39541 | ATR=0.00099 | Lot=0.068
+2026-03-30 22:45:24 [INFO    ] order_executor — [USDCAD] Səbəblər: Forex active — new_york session | 1H trend: BUY (EMA50>200 | Price 1.39245 above 15M EMA50 1.39171 | RSI=53.4 OK for BUY
+2026-03-30 22:45:24 [INFO    ] simplefx_client — SimpleFX: sifaris → BUY USDCAD lot=0.068 SL=1.39097 TP=1.39541 (Hesab: None)
+2026-03-30 22:45:25 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-01e1f0a9-b492-4f13-a6aa-50bdc4428052"
+}
+2026-03-30 22:45:25 [ERROR   ] order_executor — [USDCAD] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:45:26 [INFO    ] order_executor — [GBPJPY] ✅ Siqnal: SELL | Giriş=210.51199 | SL=210.70883 | TP=210.11831 | ATR=0.13123 | Lot=0.001
+2026-03-30 22:45:26 [INFO    ] order_executor — [GBPJPY] Səbəblər: Forex active — new_york session | 1H trend: SELL (EMA50<200) | Price 210.51199 below 15M EMA50 210.84836 | RSI=47.7 OK for SELL
+2026-03-30 22:45:26 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL GBPJPY lot=0.001 SL=210.70883 TP=210.11831 (Hesab: None)
+2026-03-30 22:45:26 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-0bff8ee2-9004-4f59-9921-7de32fcc896a"
+}
+2026-03-30 22:45:26 [ERROR   ] order_executor — [GBPJPY] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:45:27 [INFO    ] order_executor — [NZDUSD] ✅ Siqnal: SELL | Giriş=0.57195 | SL=0.57248 | TP=0.57090 | ATR=0.00035 | Lot=0.191
+2026-03-30 22:45:27 [INFO    ] order_executor — [NZDUSD] Səbəblər: Forex active — new_york session | 1H trend: SELL (EMA50<200) | Price 0.57195 below 15M EMA50 0.57221 | RSI=51.3 OK for SELL
+2026-03-30 22:45:27 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL NZDUSD lot=0.191 SL=0.57248 TP=0.57090 (Hesab: None)
+2026-03-30 22:45:27 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-7bdbc80b-5a48-407a-ad29-f0d4ff1d5ea2"
+}
+2026-03-30 22:45:27 [ERROR   ] order_executor — [NZDUSD] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:45:28 [INFO    ] order_executor — [EURGBP] ✅ Siqnal: BUY | Giriş=0.86905 | SL=0.86848 | TP=0.87019 | ATR=0.00038 | Lot=0.176
+2026-03-30 22:45:28 [INFO    ] order_executor — [EURGBP] Səbəblər: Forex active — new_york session | 1H trend: BUY (EMA50>200 | Price 0.86905 above 15M EMA50 0.86848 | RSI=58.0 OK for BUY
+2026-03-30 22:45:28 [INFO    ] simplefx_client — SimpleFX: sifaris → BUY EURGBP lot=0.176 SL=0.86848 TP=0.87019 (Hesab: None)
+2026-03-30 22:45:29 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-33706c7b-f404-426b-ab41-acff60624dd0"
+}
+2026-03-30 22:45:29 [ERROR   ] order_executor — [EURGBP] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:45:29 [INFO    ] scanner — [US100] 📰 Xəbər bloku: Xəbər bloku: US100: 'Microsoft Stock Rises After Unveiling Game-Changing Multi-Mo' (1 dəq əvvəl)
+2026-03-30 22:45:30 [INFO    ] scanner — [US500] 📰 Xəbər bloku: Xəbər bloku: US500: 'Microsoft Stock Rises After Unveiling Game-Changing Multi-Mo' (1 dəq əvvəl)
+2026-03-30 22:45:30 [INFO    ] scanner — [BTCUSD] 📰 Xəbər bloku: Xəbər bloku: BTCUSD: 'Microsoft Stock Rises After Unveiling Game-Changing Multi-Mo' (1 dəq əvvəl)
+2026-03-30 22:45:31 [INFO    ] order_executor — [ETHUSD] ✅ Siqnal: SELL | Giriş=2035.03345 | SL=2047.68619 | TP=2009.72796 | ATR=8.43516 | Lot=0.001
+2026-03-30 22:45:31 [INFO    ] order_executor — [ETHUSD] Səbəblər: Crypto 24/7 | 1H trend: SELL (EMA50<200) | Price 2035.03345 below 15M EMA50 2051.28469 | RSI=34.9 OK for SELL | Price 2035.0334 <= VWAP 2046.4788
+2026-03-30 22:45:31 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL ETHUSD lot=0.001 SL=2047.68619 TP=2009.72796 (Hesab: None)
+2026-03-30 22:45:31 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-08de9503-3dfd-4017-b320-3593743524a2"
+}
+2026-03-30 22:45:31 [ERROR   ] order_executor — [ETHUSD] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:45:32 [INFO    ] order_executor — [SOLUSD] ✅ Siqnal: SELL | Giriş=82.84881 | SL=83.24837 | TP=82.04968 | ATR=0.26638 | Lot=0.001
+2026-03-30 22:45:32 [INFO    ] order_executor — [SOLUSD] Səbəblər: Crypto 24/7 | 1H trend: SELL (EMA50<200) | Price 82.84881 below 15M EMA50 83.69507 | RSI=33.4 OK for SELL | Price 82.8488 <= VWAP 83.5845
+2026-03-30 22:45:32 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL SOLUSD lot=0.001 SL=83.24837 TP=82.04968 (Hesab: None)
+2026-03-30 22:45:32 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-453a6c18-a7ba-4910-9547-4deddeb6ab14"
+}
+2026-03-30 22:45:32 [ERROR   ] order_executor — [SOLUSD] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:45:33 [INFO    ] order_executor — [AAPL.US] ✅ Siqnal: SELL | Giriş=246.46001 | SL=247.68649 | TP=244.00704 | ATR=0.81765 | Lot=0.001
+2026-03-30 22:45:33 [INFO    ] order_executor — [AAPL.US] Səbəblər: US stock — NYSE session | 1H trend: SELL (EMA50<200) | Price 246.46001 below 15M EMA50 248.95867 | RSI=37.9 OK for SELL | Price 246.4600 <= VWAP 247.1497
+2026-03-30 22:45:33 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL AAPL.US lot=0.001 SL=247.68649 TP=244.00704 (Hesab: None)
+2026-03-30 22:45:34 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-5060e0a2-f853-451b-ac5f-60e438ca6436"
+}
+2026-03-30 22:45:34 [ERROR   ] order_executor — [AAPL.US] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:45:34 [INFO    ] scanner — [MSFT.US] 📰 Xəbər bloku: Xəbər bloku: MSFT.US: 'Microsoft Stock Rises After Unveiling Game-Changing Multi-Mo' (1 dəq əvvəl)
+2026-03-30 22:45:35 [INFO    ] scanner — [NVDA.US] 📰 Xəbər bloku: Xəbər bloku: NVDA.US: 'Microsoft Stock Rises After Unveiling Game-Changing Multi-Mo' (1 dəq əvvəl)
+2026-03-30 22:45:35 [INFO    ] order_executor — [TSLA.US] ✅ Siqnal: SELL | Giriş=356.07999 | SL=358.66837 | TP=350.90322 | ATR=1.72559 | Lot=0.001
+2026-03-30 22:45:35 [INFO    ] order_executor — [TSLA.US] Səbəblər: US stock — NYSE session | 1H trend: SELL (EMA50<200) | Price 356.07999 below 15M EMA50 363.70008 | RSI=31.2 OK for SELL | Price 356.0800 <= VWAP 361.1266
+2026-03-30 22:45:35 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL TSLA.US lot=0.001 SL=358.66837 TP=350.90322 (Hesab: None)
+2026-03-30 22:45:35 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-d6339491-349f-4c00-9e8d-46c5cd30a33a"
+}
+2026-03-30 22:45:35 [ERROR   ] order_executor — [TSLA.US] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:45:36 [INFO    ] order_executor — [AMZN.US] ✅ Siqnal: SELL | Giriş=201.02499 | SL=202.07076 | TP=198.93347 | ATR=0.69717 | Lot=0.001
+2026-03-30 22:45:36 [INFO    ] order_executor — [AMZN.US] Səbəblər: US stock — NYSE session | 1H trend: SELL (EMA50<200) | Price 201.02499 below 15M EMA50 202.85490 | RSI=40.8 OK for SELL | Price 201.0250 <= VWAP 201.8986
+2026-03-30 22:45:36 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL AMZN.US lot=0.001 SL=202.07076 TP=198.93347 (Hesab: None)
+2026-03-30 22:45:36 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "130-2813cfe5-dd19-44df-8591-9e87bb4712b9"
+}
+2026-03-30 22:45:36 [ERROR   ] order_executor — [AMZN.US] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:45:37 [INFO    ] scanner — Skan #1 tamamlandı — Skanlanan: 23 | Siqnal: 11 | İcra: 0 | Blok: 12
+2026-03-30 22:45:37 [INFO    ] scanner — ⏳ Növbəti skan 60 saniyədə...
+2026-03-30 22:45:37 [INFO    ] scanner — Bot istifadəçi tərəfindən dayandırıldı (Ctrl+C)
+2026-03-30 22:51:31 [INFO    ] main — Bot Mode:       DEMO
+2026-03-30 22:51:31 [INFO    ] main — Symbols:        23
+2026-03-30 22:51:31 [INFO    ] main — Scan Interval:  60s
+2026-03-30 22:51:31 [INFO    ] main — Trade Size:     $10.0
+2026-03-30 22:51:31 [INFO    ] main — Max Trades/Day: 2 per symbol
+2026-03-30 22:51:31 [INFO    ] main — SL Multiplier:  1.5x ATR
+2026-03-30 22:51:31 [INFO    ] main — TP Multiplier:  3.0x ATR
+2026-03-30 22:51:31 [INFO    ] main — News Filter:    ON
+2026-03-30 22:51:31 [INFO    ] main — Log File:       logs/bot.log
+2026-03-30 22:51:31 [INFO    ] main — Trades CSV:     logs/trades.csv
+2026-03-30 22:51:31 [INFO    ] main — DEMO mode: SimpleFX credentials look set — verifying connection...
+2026-03-30 22:51:31 [INFO    ] simplefx_client — SimpleFX API baglantisi test edilir...
+2026-03-30 22:51:32 [INFO    ] simplefx_client — SimpleFX: token alindi
+2026-03-30 22:51:32 [INFO    ] simplefx_client — SimpleFX: UGURLU — 3 hesab tapildi
+2026-03-30 22:51:32 [INFO    ] simplefx_client —   Hesab: ? | Balans: 1.0 | Tip: 
+2026-03-30 22:51:32 [INFO    ] simplefx_client —   Hesab: ? | Balans: 10000.0 | Tip: 
+2026-03-30 22:51:32 [INFO    ] simplefx_client —   Hesab: ? | Balans: 0.0 | Tip: 
+2026-03-30 22:51:32 [INFO    ] main — SimpleFX connection: ✅ OK
+2026-03-30 22:51:32 [INFO    ] risk_manager — Loaded today's trade counts from CSV: {}
+2026-03-30 22:51:32 [INFO    ] order_executor — OrderExecutor: DEMO rejimi — SimpleFX client yükləndi
+2026-03-30 22:51:32 [INFO    ] news_monitor — Xəbər monitoru başladı — hər 5 dəq yenilənir
+2026-03-30 22:51:41 [INFO    ] news_fetcher — 252 yeni xəbər, cəmi: 125
+2026-03-30 22:51:41 [INFO    ] news_monitor — [18:51:41] Xəbərlər yeniləndi — 85 xəbər (#1)
+2026-03-30 22:51:41 [INFO    ] news_filter — NewsFilter: NewsMonitor ilə qoşuldu — AKTİV
+2026-03-30 22:51:41 [INFO    ] scanner — Davamlı skan döngüsü başladı — interval: 60s
+2026-03-30 22:51:41 [INFO    ] scanner — Dayandırmaq üçün Ctrl+C basın
+2026-03-30 22:51:41 [INFO    ] scanner — ────────────────────────────────────────────────────────────
+2026-03-30 22:51:41 [INFO    ] scanner — Skan #1 başladı — 2026-03-30 18:51:41 UTC
+2026-03-30 22:51:41 [INFO    ] scanner — Rejim: DEMO | Simvol: 23
+2026-03-30 22:51:41 [INFO    ] scanner — Bu günkü ticarətlər: {}
+2026-03-30 22:51:41 [INFO    ] scanner — ────────────────────────────────────────────────────────────
+2026-03-30 22:51:41 [INFO    ] news_fetcher — 40 yeni xəbər, cəmi: 125
+2026-03-30 22:51:41 [INFO    ] news_monitor — [18:51:41] Xəbərlər yeniləndi — 85 xəbər (#2)
+2026-03-30 22:51:41 [INFO    ] scanner — [EURUSD] 📰 Xəbər bloku: Xəbər bloku: EURUSD: 'Microsoft Stock Rises After Unveiling Game-Changing Multi-Mo' (7 dəq əvvəl)
+2026-03-30 22:51:42 [INFO    ] scanner — [GBPUSD] 📰 Xəbər bloku: Xəbər bloku: GBPUSD: 'Powell says Fed can ’wait and see’ how war affects inflation' (15 dəq əvvəl)
+2026-03-30 22:51:42 [INFO    ] scanner — [USDJPY] 📰 Xəbər bloku: Xəbər bloku: USDJPY: 'Powell says Fed can ’wait and see’ how war affects inflation' (15 dəq əvvəl)
+2026-03-30 22:51:43 [INFO    ] scanner — [AUDUSD] 📰 Xəbər bloku: Xəbər bloku: AUDUSD: 'Powell says Fed can ’wait and see’ how war affects inflation' (15 dəq əvvəl)
+2026-03-30 22:51:43 [INFO    ] scanner — [USDCAD] 📰 Xəbər bloku: Xəbər bloku: USDCAD: 'Powell says Fed can ’wait and see’ how war affects inflation' (15 dəq əvvəl)
+2026-03-30 22:51:44 [INFO    ] order_executor — [GBPJPY] ✅ Siqnal: SELL | Giriş=210.46001 | SL=210.66360 | TP=210.05283 | ATR=0.13573 | Lot=0.001
+2026-03-30 22:51:44 [INFO    ] order_executor — [GBPJPY] Səbəblər: Forex active — new_york session | 1H trend: SELL (EMA50<200) | Price 210.46001 below 15M EMA50 210.84632 | RSI=45.1 OK for SELL
+2026-03-30 22:51:44 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL GBPJPY lot=0.001 SL=210.66360 TP=210.05283 (Hesab: 3100512)
+2026-03-30 22:51:44 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "330-73479770-890c-4106-a1a1-3fe67c9c6b76"
+}
+2026-03-30 22:51:44 [ERROR   ] order_executor — [GBPJPY] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:51:45 [INFO    ] order_executor — [NZDUSD] ✅ Siqnal: SELL | Giriş=0.57202 | SL=0.57251 | TP=0.57102 | ATR=0.00033 | Lot=0.201
+2026-03-30 22:51:45 [INFO    ] order_executor — [NZDUSD] Səbəblər: Forex active — new_york session | 1H trend: SELL (EMA50<200) | Price 0.57202 below 15M EMA50 0.57220 | RSI=52.4 OK for SELL
+2026-03-30 22:51:45 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL NZDUSD lot=0.201 SL=0.57251 TP=0.57102 (Hesab: 3100512)
+2026-03-30 22:51:45 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "330-5589e0ed-2f17-408d-b9c4-25093490d281"
+}
+2026-03-30 22:51:45 [ERROR   ] order_executor — [NZDUSD] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:51:46 [INFO    ] order_executor — [EURGBP] ✅ Siqnal: BUY | Giriş=0.86917 | SL=0.86858 | TP=0.87035 | ATR=0.00039 | Lot=0.169
+2026-03-30 22:51:46 [INFO    ] order_executor — [EURGBP] Səbəblər: Forex active — new_york session | 1H trend: BUY (EMA50>200 | Price 0.86917 above 15M EMA50 0.86848 | RSI=60.3 OK for BUY
+2026-03-30 22:51:46 [INFO    ] simplefx_client — SimpleFX: sifaris → BUY EURGBP lot=0.169 SL=0.86858 TP=0.87035 (Hesab: 3100512)
+2026-03-30 22:51:46 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "330-be9b0b7b-2e1b-4fe7-8f61-3e790f33c746"
+}
+2026-03-30 22:51:46 [ERROR   ] order_executor — [EURGBP] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:51:47 [INFO    ] scanner — [US100] 📰 Xəbər bloku: Xəbər bloku: US100: 'Microsoft Stock Rises After Unveiling Game-Changing Multi-Mo' (7 dəq əvvəl)
+2026-03-30 22:51:47 [INFO    ] scanner — [US500] 📰 Xəbər bloku: Xəbər bloku: US500: 'Microsoft Stock Rises After Unveiling Game-Changing Multi-Mo' (7 dəq əvvəl)
+2026-03-30 22:51:48 [INFO    ] scanner — [BTCUSD] 📰 Xəbər bloku: Xəbər bloku: BTCUSD: 'Microsoft Stock Rises After Unveiling Game-Changing Multi-Mo' (7 dəq əvvəl)
+2026-03-30 22:51:48 [INFO    ] order_executor — [ETHUSD] ✅ Siqnal: SELL | Giriş=2034.21362 | SL=2046.30084 | TP=2010.03918 | ATR=8.05815 | Lot=0.001
+2026-03-30 22:51:48 [INFO    ] order_executor — [ETHUSD] Səbəblər: Crypto 24/7 | 1H trend: SELL (EMA50<200) | Price 2034.21362 below 15M EMA50 2050.59940 | RSI=34.5 OK for SELL | Price 2034.2136 <= VWAP 2046.3714
+2026-03-30 22:51:48 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL ETHUSD lot=0.001 SL=2046.30084 TP=2010.03918 (Hesab: 3100512)
+2026-03-30 22:51:48 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "330-0eeee6f4-1be9-48f3-bca8-72fa4b1aa779"
+}
+2026-03-30 22:51:48 [ERROR   ] order_executor — [ETHUSD] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:51:49 [INFO    ] order_executor — [SOLUSD] ✅ Siqnal: SELL | Giriş=82.82816 | SL=83.20535 | TP=82.07377 | ATR=0.25146 | Lot=0.001
+2026-03-30 22:51:49 [INFO    ] order_executor — [SOLUSD] Səbəblər: Crypto 24/7 | 1H trend: SELL (EMA50<200) | Price 82.82816 below 15M EMA50 83.66079 | RSI=33.1 OK for SELL | Price 82.8282 <= VWAP 83.5844
+2026-03-30 22:51:49 [INFO    ] simplefx_client — SimpleFX: sifaris → SELL SOLUSD lot=0.001 SL=83.20535 TP=82.07377 (Hesab: 3100512)
+2026-03-30 22:51:49 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "330-4e086fa7-d1e2-4a21-add1-057f8e5983e6"
+}
+2026-03-30 22:51:49 [ERROR   ] order_executor — [SOLUSD] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-03-30 22:51:50 [INFO    ] scanner — Bot istifadəçi tərəfindən dayandırıldı (Ctrl+C)
+2026-04-01 20:24:52 [INFO    ] main — Bot Mode:       DEMO
+2026-04-01 20:24:52 [INFO    ] main — Symbols:        23
+2026-04-01 20:24:52 [INFO    ] main — Scan Interval:  60s
+2026-04-01 20:24:52 [INFO    ] main — Trade Size:     $10.0
+2026-04-01 20:24:52 [INFO    ] main — Max Trades/Day: 2 per symbol
+2026-04-01 20:24:52 [INFO    ] main — SL Multiplier:  1.5x ATR
+2026-04-01 20:24:52 [INFO    ] main — TP Multiplier:  3.0x ATR
+2026-04-01 20:24:52 [INFO    ] main — News Filter:    ON
+2026-04-01 20:24:52 [INFO    ] main — Log File:       logs/bot.log
+2026-04-01 20:24:52 [INFO    ] main — Trades CSV:     logs/trades.csv
+2026-04-01 20:24:52 [INFO    ] main — DEMO mode: SimpleFX credentials look set — verifying connection...
+2026-04-01 20:24:52 [INFO    ] simplefx_client — SimpleFX API baglantisi test edilir...
+2026-04-01 20:24:53 [INFO    ] simplefx_client — SimpleFX: token alindi
+2026-04-01 20:24:53 [INFO    ] simplefx_client — SimpleFX: UGURLU — 3 hesab tapildi
+2026-04-01 20:24:53 [INFO    ] simplefx_client —   Hesab: ? | Balans: 1.0 | Tip: 
+2026-04-01 20:24:53 [INFO    ] simplefx_client —   Hesab: ? | Balans: 10000.0 | Tip: 
+2026-04-01 20:24:53 [INFO    ] simplefx_client —   Hesab: ? | Balans: 0.0 | Tip: 
+2026-04-01 20:24:53 [INFO    ] main — SimpleFX connection: ✅ OK
+2026-04-01 20:24:53 [INFO    ] risk_manager — Loaded today's trade counts from CSV: {}
+2026-04-01 20:24:53 [INFO    ] order_executor — OrderExecutor: DEMO rejimi — SimpleFX client yükləndi
+2026-04-01 20:24:53 [INFO    ] news_monitor — Xəbər monitoru başladı — hər 5 dəq yenilənir
+2026-04-01 20:25:04 [INFO    ] news_fetcher — 237 yeni xəbər, cəmi: 175
+2026-04-01 20:25:04 [INFO    ] news_monitor — [16:25:04] Xəbərlər yeniləndi — 151 xəbər (#1)
+2026-04-01 20:25:04 [INFO    ] news_filter — NewsFilter: NewsMonitor ilə qoşuldu — AKTİV
+2026-04-01 20:25:04 [INFO    ] scanner — Davamlı skan döngüsü başladı — interval: 60s
+2026-04-01 20:25:04 [INFO    ] scanner — Dayandırmaq üçün Ctrl+C basın
+2026-04-01 20:25:04 [INFO    ] scanner — ────────────────────────────────────────────────────────────
+2026-04-01 20:25:04 [INFO    ] scanner — Skan #1 başladı — 2026-04-01 16:25:04 UTC
+2026-04-01 20:25:04 [INFO    ] scanner — Rejim: DEMO | Simvol: 23
+2026-04-01 20:25:04 [INFO    ] scanner — Bu günkü ticarətlər: {}
+2026-04-01 20:25:04 [INFO    ] scanner — ────────────────────────────────────────────────────────────
+2026-04-01 20:25:04 [INFO    ] news_fetcher — 30 yeni xəbər, cəmi: 175
+2026-04-01 20:25:04 [INFO    ] news_monitor — [16:25:04] Xəbərlər yeniləndi — 151 xəbər (#2)
+2026-04-01 20:25:06 [INFO    ] scanner — [EURUSD] 📰 Xəbər bloku: Xəbər bloku: EURUSD: 'Nasdaq and Dow continue rally as Trump says Iran asks for ce' (17 dəq əvvəl)
+2026-04-01 20:25:10 [INFO    ] scanner — [US30] 📰 Xəbər bloku: Xəbər bloku: US30: 'Nasdaq and Dow continue rally as Trump says Iran asks for ce' (17 dəq əvvəl)
+2026-04-01 20:25:11 [INFO    ] order_executor — [ETHUSD] ✅ Siqnal: BUY | Giriş=2130.75366 | SL=2119.66155 | TP=2152.93789 | ATR=7.39474 | Lot=0.001
+2026-04-01 20:25:11 [INFO    ] order_executor — [ETHUSD] Səbəblər: Crypto 24/7 | 1H trend: BUY (EMA50>200 | Price 2130.75366 above 15M EMA50 2123.49487 | RSI=53.0 OK for BUY | Price 2130.7537 >= VWAP 2127.0610
+2026-04-01 20:25:11 [INFO    ] simplefx_client — SimpleFX: sifaris → BUY ETHUSD lot=0.001 SL=2119.66155 TP=2152.93789 (Hesab: 3100512)
+2026-04-01 20:25:11 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "201-3c76ce23-767d-4a99-9010-4f5e5e39c5f4"
+}
+2026-04-01 20:25:11 [ERROR   ] order_executor — [ETHUSD] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-04-01 20:25:13 [INFO    ] scanner — Skan #1 tamamlandı — Skanlanan: 23 | Siqnal: 1 | İcra: 0 | Blok: 22
+2026-04-01 20:25:13 [INFO    ] scanner — ⏳ Növbəti skan 60 saniyədə...
+2026-04-01 20:26:13 [INFO    ] scanner — ────────────────────────────────────────────────────────────
+2026-04-01 20:26:13 [INFO    ] scanner — Skan #2 başladı — 2026-04-01 16:26:13 UTC
+2026-04-01 20:26:13 [INFO    ] scanner — Rejim: DEMO | Simvol: 23
+2026-04-01 20:26:13 [INFO    ] scanner — Bu günkü ticarətlər: {}
+2026-04-01 20:26:13 [INFO    ] scanner — ────────────────────────────────────────────────────────────
+2026-04-01 20:26:14 [INFO    ] scanner — [EURUSD] 📰 Xəbər bloku: Xəbər bloku: EURUSD: 'Nasdaq and Dow continue rally as Trump says Iran asks for ce' (18 dəq əvvəl)
+2026-04-01 20:26:18 [INFO    ] scanner — [US30] 📰 Xəbər bloku: Xəbər bloku: US30: 'Nasdaq and Dow continue rally as Trump says Iran asks for ce' (18 dəq əvvəl)
+2026-04-01 20:26:19 [INFO    ] order_executor — [ETHUSD] ✅ Siqnal: BUY | Giriş=2130.99097 | SL=2119.88250 | TP=2153.20789 | ATR=7.40564 | Lot=0.001
+2026-04-01 20:26:19 [INFO    ] order_executor — [ETHUSD] Səbəblər: Crypto 24/7 | 1H trend: BUY (EMA50>200 | Price 2130.99097 above 15M EMA50 2123.50418 | RSI=53.1 OK for BUY | Price 2130.9910 >= VWAP 2127.0689
+2026-04-01 20:26:19 [INFO    ] simplefx_client — SimpleFX: sifaris → BUY ETHUSD lot=0.001 SL=2119.88250 TP=2153.20789 (Hesab: 3100512)
+2026-04-01 20:26:19 [ERROR   ] simplefx_client — SimpleFX: sifaris redd edildi HTTP 409: {
+  "code": 1406,
+  "message": "INVALID_REALITY",
+  "webRequestId": "201-c451fcd5-cfbd-489e-8e64-b5c22714fab6"
+}
+2026-04-01 20:26:19 [ERROR   ] order_executor — [ETHUSD] 🔴 Sifariş uğursuz — ERROR olaraq yazıldı
+2026-04-01 20:26:22 [INFO    ] scanner — Skan #2 tamamlandı — Skanlanan: 23 | Siqnal: 1 | İcra: 0 | Blok: 22
+2026-04-01 20:26:22 [INFO    ] scanner — ⏳ Növbəti skan 60 saniyədə...
+2026-04-01 20:26:55 [INFO    ] scanner — Bot istifadəçi tərəfindən dayandırıldı (Ctrl+C)
